@@ -1,0 +1,2 @@
+# Hacking simulation
+This is the back end work that will allow the developers, and other uses of this interface. The simulation uses a Kali VM with the Metasploit framework. It utilizes the [ezHack]( https://github.com/burtonyaboy/ezhack) tool to carry out these commands. This test bed allows us (the developers) to test out the effectiveness and timeliness of our UI interface in realistic hacking situations that may otherwise be carried out by a person that has proper cyber security training or a hobbyist hacker.
