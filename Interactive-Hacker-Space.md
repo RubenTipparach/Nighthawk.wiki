@@ -1,0 +1,2 @@
+# Interactive Hacker Space
+This module allows the user to execute commands in a single attack, or a batch of attacks across the network. The command interface will be simple and intuitive to use, but will allow for really powerful hacking techniques and tactics.
